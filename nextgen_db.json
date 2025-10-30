@@ -1,0 +1,69 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Xalqaro Diplomatiya Kuni",
+      "date": "15-Dekabr, 2024",
+      "time": "10:00 - 17:00",
+      "location": "Asosiy Bino",
+      "description": "Xalqaro diplomatlar bilan uchrashuv va diplomatik protokol treningi",
+      "registration_link": "https://forms.gle/J3BJbexrBm5Wgmht8"
+    },
+    {
+      "id": 2,
+      "title": "Startap Kuni",
+      "date": "22-Dekabr, 2024",
+      "time": "14:00 - 18:00",
+      "location": "Innovatsiya Markazi",
+      "description": "Yosh tadbirkorlar va investorlar uchun maxsus tadhirlar seriyasi",
+      "registration_link": "https://forms.gle/J3BJbexrBm5Wgmht8"
+    },
+    {
+      "id": 3,
+      "title": "Xalqaro Konferensiya",
+      "date": "05-Yanvar, 2025",
+      "time": "09:00 - 18:00",
+      "location": "Konferensiya Zali",
+      "description": "Kelajak Diplomatiyasi: Yangi Realidad mavzusidagi yillik konferensiya",
+      "registration_link": "https://forms.gle/J3BJbexrBm5Wgmht8"
+    }
+  ],
+  "gallery": [
+    {
+      "id": 1,
+      "title": "Xalqaro Konferensiya",
+      "date": "Noyabr 2025",
+      "image_url": "https://example.com/photo1.jpg",
+      "description": "Xalqaro konferensiyadan lavhalar"
+    },
+    {
+      "id": 2,
+      "title": "Diplomatik Trening",
+      "date": "Oktyabr 2025",
+      "image_url": "https://example.com/photo2.jpg",
+      "description": "Diplomatik protokol treningi"
+    },
+    {
+      "id": 3,
+      "title": "Hamkorlar Uchrashuvi",
+      "date": "Sentyabr 2025",
+      "image_url": "https://example.com/photo3.jpg",
+      "description": "Xalqaro hamkorlar bilan uchrashuv"
+    }
+  ],
+  "members": [],
+  "news": [
+    {
+      "id": 1,
+      "title": "Yangi Hamkorlik",
+      "content": "Koreya universiteti bilan yangi hamkorlik shartnomasi imzolandi",
+      "date": "2024-12-01"
+    },
+    {
+      "id": 2,
+      "title": "Mukofot",
+      "content": "Klubimiz 'Eng yaxshi yoshlar klubi' nominatsiyasida g'olib bo'ldi",
+      "date": "2024-11-25"
+    }
+  ]
+}
